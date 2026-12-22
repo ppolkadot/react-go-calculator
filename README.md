@@ -84,4 +84,3 @@ The [UI tests](frontend/src/App.test.tsx) cover keyboard submission, focus on th
 - The Go service separates the arithmetic, HTTP handler, and server startup. It uses the standard library and keeps no persistent state.
 - The API accepts one JSON object per request with a 4 KiB body limit. It rejects null and nonnumeric operands.
 - Arithmetic uses IEEE 754 binary64. Results can show rounding artifacts such as `0.1 + 0.2 = 0.30000000000000004`. The API rejects non-finite inputs and results. The UI accepts a decimal point and optional scientific notation.
-- The assignment's four required operations define the implemented scope.
